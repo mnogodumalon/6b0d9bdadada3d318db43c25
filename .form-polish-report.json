@@ -1,0 +1,61 @@
+{
+  "entities": {
+    "Abteilungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es sich um reine Stammdaten mit unabhängigen Beitragssätzen ohne Rechenkette handelt."
+    },
+    "Mitglieder": {
+      "placeholders_set": 13,
+      "defaults_keys": [
+        "eintrittsdatum",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da die Beitragsklasse eine Fallunterscheidung zwischen Erwachsenen- und Kinderbeitrag erfordern würde und die Daten sonst keine Berechnung hergeben."
+    },
+    "Beiträge": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "jahr",
+        "faellig_am",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da Betrag und Jahr Eingabewerte sind und keine Datumspaare oder Preise über applookup berechnet werden können."
+    },
+    "Veranstaltungen": {
+      "placeholders_set": 8,
+      "defaults_keys": [
+        "datum",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da kein Datumspaar und kein Mengen-Preis-Zusammenhang besteht und die Jahresbeiträge der Abteilung nicht zum Kostenbeitrag der Veranstaltung gehören."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "angemeldet_am",
+        "anzahl_personen",
+        "status"
+      ],
+      "computed_keys": [
+        "_gesamtbeitrag"
+      ],
+      "reason": "Gesamtbeitrag als virtuelles Feld aus Personenzahl mal Kostenbeitrag der Veranstaltung, da dieser über applookup erreichbar ist."
+    },
+    "Helferschichten": {
+      "placeholders_set": 7,
+      "defaults_keys": [
+        "beginn",
+        "benoetigte_helfer"
+      ],
+      "computed_keys": [
+        "_schicht_dauer_stunden"
+      ],
+      "reason": "Beginn und Ende bilden ein Paar, daher eine Dauer in Stunden als virtuelles Feld; die numerischen Felder der Veranstaltung ergeben keine sinnvolle Summe."
+    }
+  }
+}

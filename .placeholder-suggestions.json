@@ -1,0 +1,55 @@
+{
+  "AbteilungenDialog.tsx": {
+    "jahresbeitrag_erwachsene": "z. B. 120",
+    "jahresbeitrag_kinder": "z. B. 60",
+    "abteilungsleiter": "Wer leitet die Abteilung?"
+  },
+  "MitgliederDialog.tsx": {
+    "mitgliedsnummer": "z. B. M-2026-001",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "geburtsdatum": "Wann wurde das Mitglied geboren?",
+    "email": "z. B. anna@beispiel.de",
+    "abteilung": "Welche Abteilung?",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 12a",
+    "plz": "z. B. 96103",
+    "ort": "z. B. Hallstadt",
+    "eintrittsdatum": "Wann ist das Mitglied eingetreten?",
+    "austrittsdatum": "Wann ist es ausgetreten?",
+    "notizen": "Besonderheiten zum Mitglied"
+  },
+  "BeitraegeDialog.tsx": {
+    "jahr": "z. B. 2026",
+    "betrag": "z. B. 120",
+    "faellig_am": "Wann ist der Beitrag fällig?",
+    "bezahlt_am": "Wann wurde bezahlt?",
+    "mitglied": "Welches Mitglied?"
+  },
+  "VeranstaltungenDialog.tsx": {
+    "titel": "z. B. Sommerfest 2026",
+    "beschreibung": "Worum geht es bei der Veranstaltung?",
+    "datum": "Wann findet sie statt?",
+    "ort": "z. B. Sporthalle Hallstadt",
+    "max_teilnehmer": "z. B. 50",
+    "anmeldeschluss": "Bis wann anmelden?",
+    "kostenbeitrag": "z. B. 15",
+    "abteilung": "Welche Abteilung?"
+  },
+  "AnmeldungenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "mitglied": "Welches Mitglied?",
+    "angemeldet_am": "Wann war die Anmeldung?",
+    "anzahl_personen": "z. B. 2",
+    "bemerkung": "Besonderheiten oder Wünsche"
+  },
+  "HelferschichtenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "helfer": "Wer hilft mit?",
+    "bezeichnung": "z. B. Kuchenverkauf",
+    "beginn": "Wann beginnt die Schicht?",
+    "ende": "Wann endet die Schicht?",
+    "benoetigte_helfer": "z. B. 4",
+    "bemerkung": "Hinweise zur Schicht"
+  }
+}
